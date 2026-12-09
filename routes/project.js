@@ -609,7 +609,7 @@ router.put('/:id', ensureAuthenticated, checkProjectAccess, async (req, res, nex
         }
 
         const updatedProject = await Project.findByIdAndUpdate(id, update, {
-            new: true,
+            returnDocument: 'after',
             runValidators: true,
         });
         if (!updatedProject) {

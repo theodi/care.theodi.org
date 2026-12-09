@@ -31,7 +31,7 @@ db.once('open', function() {
 
 const express = require('express');
 const session = require('express-session');
-const MongoStore = require('connect-mongo');
+const { MongoStore } = require('connect-mongo');
 const passport = require('./passport'); // Require the passport module
 const authRoutes = require('./routes/auth'); // Require the authentication routes module
 const subscriptionRoutes = require('./routes/subscriptions');
